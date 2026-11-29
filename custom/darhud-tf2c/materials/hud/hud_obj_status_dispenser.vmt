@@ -1,6 +1,6 @@
 "UnlitGeneric"
 {
-	"$baseTexture" "vgui/logos/buildings/hud_obj_status_dispenser"
+	"$baseTexture" "hud/hud_obj_status_dispenser"
 	"$vertexcolor" 1
 	"$no_fullbright" 1
 	"$ignorez" 1
