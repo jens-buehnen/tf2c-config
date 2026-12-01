@@ -1,0 +1,538 @@
+//-----------------------------
+//--CRITERION--
+//-----------------------------
+criterion "WeaponIsFestiveScattergunDouble" "item_name" "Festive Force-a-Nature" "required" weight 10
+criterion "WeaponIsAustraliumScattergunDouble" "item_name" "Australium Force-a-Nature" "required" weight 10
+criterion "WeaponIsFestiveHolyMackerel" "item_name" "Festive Holy Mackerel" "required" weight 10
+criterion "WeaponIsFestiveBackup" "item_name" "Festive Buff Banner" "required" weight 10
+criterion "WeaponIsFamilyBusiness" "item_name" "The Family Business" "required" weight 10
+criterion "WeaponIsDragonsFury" "item_name" "The Dragon's Fury" "required" weight 10
+criterion "WeaponIsGasCan" "item_name" "The Gas Passer" "required" weight 10
+criterion "WeaponIsSlap" "item_name" "The Hot Hand" "required" weight 10
+criterion "WeaponIsFestiveFrontierJustice" "item_name" "Festive Frontier Justice" "required" weight 10
+criterion "WeaponIsAustraliumFrontierJustice" "item_name" "Australium Frontier Justice" "required" weight 10
+criterion "WeaponIsKritzkriegTF2" "item_name" "The Kritzkrieg (TF2)" "required" weight 10
+criterion "WeaponIsUbersawTF2" "item_name" "The Übersaw (TF2)" "required" weight 10
+criterion "WeaponIsFestiveUbersaw" "item_name" "Festive Ubersaw" "required" weight 10
+criterion "WeaponIsChargedSMG" "item_name" "The Cleaner's Carbine" "required" weight 10
+criterion "ConceptTauntLaugh" "Concept" "TLK_TAUNT_LAUGH" "required" weight 10
+criterion "ConceptTauntEurekaTeleport" "Concept" "TLK_TAUNT_EUREKA_EFFECT" "required" weight 10
+//-----------------------------
+//--SCOUT STUFF--
+//-----------------------------
+	response "ScoutTauntPrimaryDouble"
+	{
+		scene "scenes/player/scout/low/taunt01_alt_vocal01.vcd"
+		scene "scenes/player/scout/low/taunt01_alt_vocal02.vcd"
+		scene "scenes/player/scout/low/taunt01_alt_vocal03.vcd"
+	}
+	response "ScoutTauntPlayerItem1"
+	{
+		scene "scenes/player/scout/low/taunt04_v1.vcd"
+	}
+	response "ScoutTauntGrandSlam"
+	{
+		scene "scenes/player/scout/low/taunt05_v1.vcd"
+	}
+	response "ScoutTauntLaugh"
+	{
+		scene "scenes/player/Scout/low/taunt_laugh.vcd"
+	}
+	rule ScoutTauntScattergunDouble
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsScattergunDouble
+		response ScoutTauntPrimaryDouble
+	}
+	rule ScoutTauntFestiveScattergunDouble
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsFestiveScattergunDouble
+		response ScoutTauntPrimaryDouble
+	}
+	rule ScoutTauntAustraliumScattergunDouble
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsAustraliumScattergunDouble
+		response ScoutTauntPrimaryDouble
+	}
+	rule ScoutTauntSodaPopper
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsSodaPopper
+		response ScoutTauntPrimaryDouble
+	}
+	rule ScoutTauntPEPBrawlerBlaster
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsPEPBrawlerBlaster
+		response ScoutTauntPrimaryDouble
+	}
+	rule ScoutTauntShortstop
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsShortstop
+		response ScoutTauntSecondary
+	}
+	rule ScoutTauntHandgunScoutSecondary
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsHandgunScoutSecondary
+		response ScoutTauntSecondary
+	}
+	rule ScoutTauntMadMilk
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsMadMilk
+		response ScoutTauntSecondary
+	}
+	rule ScoutTauntMutatedMilk
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsMutatedMilk
+		response ScoutTauntSecondary
+	}
+	rule ScoutTauntSDCleaver
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsSDCleaver
+		response ScoutTauntSecondary
+	}
+	rule ScoutTauntPlayerItem1
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsLunchboxDrink
+		ApplyContext "ScoutIsCrit:1:3"
+		response ScoutTauntPlayerItem1
+	}
+	rule ScoutTauntWoodBat
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsWoodBat
+		response ScoutTauntGrandSlam
+	}
+	rule ScoutTauntHolyMackerel
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsHolyMackerel
+		response ScoutTauntMelee
+	}
+	rule ScoutTauntFestiveHolyMackerel
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsFestiveHolyMackerel
+		response ScoutTauntMelee
+	}
+	rule ScoutTauntAtomizer
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsAtomizer
+		response ScoutTauntGrandSlam
+	}
+	rule ScoutTauntUnarmedCombat
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsUnarmedCombat
+		response ScoutTauntMelee
+	}
+	rule ScoutTauntWrapAssassin
+	{
+		criteria ConceptPlayerTaunt IsScout WeaponIsWrapAssassin
+		response ScoutTauntMelee
+	}
+	rule ScoutTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsScout
+		response ScoutTauntLaugh
+	}
+//-----------------------------
+//--SOLDIER STUFF--
+//-----------------------------
+	response "SoldierTauntDirectHit"
+	{
+		scene "scenes/player/soldier/low/taunt07.vcd"
+	}
+	response "SoldierTauntCowMangler"
+	{
+		scene "scenes/player/soldier/low/taunt08.vcd"
+	}
+	response "SoldierTauntRobot"
+	{
+		scene "scenes/player/soldier/low/taunt09.vcd"
+	}
+    response "SoldierTauntLaugh"
+	{
+		scene "scenes/player/Soldier/low/taunt_laugh.vcd"
+	}
+	rule SoldierTauntDirectHit
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsDirectHit
+		response SoldierTauntDirectHit
+	}
+	rule SoldierTauntBeggarsBazooka
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsBeggarsBazooka
+		response SoldierTauntDirectHit
+	}
+	rule SoldierTauntCowMangler
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsCowMangler
+		response SoldierTauntCowMangler
+	}
+	rule SoldierTauntPlayerAirStrike
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsRocketLauncherAirStrike
+		response SoldierTauntPrimary
+	}
+	rule SoldierTauntBanner
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsBanner
+		response SoldierTauntSecondary
+	}
+	rule SoldierTauntSashimono
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsSashimono
+		response SoldierTauntSecondary
+	}
+	rule SoldierTauntBackup
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsBackup
+		response SoldierTauntSecondary
+	}
+	rule SoldierTauntFestiveBackup
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsFestiveBackup
+		response SoldierTauntSecondary
+	}
+	rule SoldierTauntRobot
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsRayGun
+		response SoldierTauntRobot
+	}
+	rule SoldierTauntEqualizer
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsEqualizer
+		response SoldierTauntAnchor
+	}
+	rule SoldierTauntEscapePlan
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsEscapePlan
+		response SoldierTauntAnchor
+	}
+	rule SoldierTauntKatana
+	{
+		criteria ConceptPlayerTaunt IsSoldier WeaponIsKatana
+		response SoldierTauntDirectHit
+	}
+	rule SoldierTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsSoldier
+		response SoldierTauntLaugh
+	}
+//-----------------------------
+//--PYRO STUFF--
+//-----------------------------
+	response "PyroTauntRainblower"
+	{
+		scene "scenes/player/pyro/low/taunt_bubbles.vcd"
+	}
+	response "PyroTauntScorchShot"
+	{
+		scene "scenes/player/pyro/low/taunt_scorch_shot.vcd"
+	}
+	response "PyroTauntThirdDegree"
+	{
+		scene "scenes/player/pyro/low/drg_axe_taunt.vcd"	
+	}
+	response "PyroTauntAnnihilator"
+	{
+		scene "scenes/player/pyro/low/annihilator_taunt.vcd"	
+	}
+	response "PyroTauntLollichop"
+	{
+		scene "scenes/player/pyro/low/taunt_lollichop.vcd"
+	}
+	response "PyroTauntLaugh"
+	{
+		scene "scenes/player/Pyro/low/taunt_laugh.vcd"
+	}
+	rule PyroTauntPlayerRainblower
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsRainblower
+		response PyroTauntRainblower
+	}
+	rule PyroTauntDragonsFury
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsDragonsFury
+		response PyroTauntPrimary
+	}
+	rule PyroTauntPlayerScorchShot
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsScorchShot
+		response PyroTauntScorchShot
+	}
+	rule PyroTauntManmelter
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsManmelter
+		response PyroTauntSecondary
+	}
+	rule PyroTauntGasCan
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsGasCan
+		response PyroTauntSecondary
+	}
+	rule PyroTauntThirdDegree
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsThirdDegree
+		response PyroTauntThirdDegree
+	}
+	rule PyroTauntAnnihilator
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsAnnihilator
+		response PyroTauntAnnihilator
+	}
+	rule PyroTauntPlayerLollichop
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsLollichop
+		response PyroTauntLollichop
+	}
+	rule PyroTauntSlap
+	{
+		criteria ConceptPlayerTaunt IsPyro WeaponIsSlap
+		response PyroTauntSecondary
+	}
+	rule PyroTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsPyro
+		response PyroTauntLaugh
+	}
+//-----------------------------
+//--DEMOMAN STUFF--
+//-----------------------------
+	response "DemomanTauntSword"
+	{
+		scene "scenes/player/demoman/low/taunt09.vcd"
+	}
+	response "DemomanTauntCaber"
+	{
+		scene "scenes/player/demoman/low/taunt04_v1.vcd" 
+		scene "scenes/player/demoman/low/taunt04_v2.vcd" 
+	}
+	response "DemomanTauntLaugh"
+	{
+		scene "scenes/player/Demoman/low/taunt_laugh.vcd"
+	}
+	rule DemomanTauntLooseCannon
+	{
+		criteria ConceptPlayerTaunt IsDemoman WeaponIsLooseCannon
+		response DemomanTauntSecondary
+	}
+	rule DemomanTauntDefender
+	{
+		criteria ConceptPlayerTaunt IsDemoman WeaponIsDefender
+		response DemomanTauntMineLayer
+	}
+	rule DemomanTauntSword
+	{
+		criteria ConceptPlayerTaunt IsDemoman WeaponIsSword WeaponIsNotAxe // Modified to exclude Skullcutter.
+		response DemomanTauntSword
+	}
+	rule DemomanTauntKatana
+	{
+		criteria ConceptPlayerTaunt IsDemoman WeaponIsKatana
+		response DemomanTauntSword
+	}
+	rule DemomanTauntPlayerScotsmansSkullcutter
+	{
+		criteria ConceptPlayerTaunt IsDemoman WeaponIsScotsmansSkullcutter
+		response DemomanTauntSecondary
+	}
+	rule DemomanTauntCaber
+	{
+		criteria ConceptPlayerTaunt IsDemoman WeaponIsCaber
+		response DemomanTauntCaber
+	}
+	Rule DemomanTauntPainTrain
+	{
+		criteria ConceptPlayerTaunt IsDemoman WeaponIsPainTrain
+		Response DemomanTauntSecondary
+	}
+	rule DemomanTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsDemoman
+		response DemomanTauntLaugh
+	}
+//-----------------------------
+//--HEAVY STUFF--
+//-----------------------------
+	response "HeavyTauntPlayerItem3"
+	{
+		scene "scenes/player/heavy/low/taunt04.vcd"
+	}
+	response "HeavyTauntPlayerGloves"
+	{
+		scene "scenes/player/heavy/low/taunt05.vcd"
+	}
+	response "HeavyTauntLaugh"
+	{
+		scene "scenes/player/Heavy/low/taunt_laugh.vcd"
+	}
+	rule HeavyTauntPlayerItem2
+	{
+		criteria ConceptPlayerTaunt IsHeavy WeaponIsBenja
+		response HeavyTauntPlayerItem3
+	}
+	rule HeavyTauntPlayerItem2Alt
+	{
+		criteria ConceptPlayerTaunt IsHeavy WeaponIsFishcake
+		response HeavyTauntPlayerItem3
+	}
+	rule HeavyTauntPlayerItem3
+	{
+		criteria ConceptPlayerTaunt IsHeavy WeaponIsSteak
+		response HeavyTauntPlayerItem3
+	}
+	rule HeavyTauntPlayerGloves
+	{
+		criteria ConceptPlayerTaunt IsHeavy WeaponIsGloves
+		response HeavyTauntPlayerGloves
+	}
+	rule HeavyTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsHeavy
+		response HeavyTauntLaugh
+	}
+//-----------------------------
+//--ENGINEER STUFF--
+//-----------------------------
+	response "EngineerTauntGuitar"
+	{
+		scene "scenes/player/engineer/low/taunt07.vcd"
+	}
+	response "EngineerTauntRobotArm"
+	{
+		scene "scenes/player/engineer/low/taunt09.vcd"
+	}
+	response "EngineerTauntEurekaEffect"
+	{
+		scene "scenes/player/engineer/low/taunt_drg_melee.vcd"	
+	}
+	response "EngineerTauntLaugh"
+	{
+		scene "scenes/player/Engineer/low/taunt_laugh.vcd"
+	}
+	rule EngineerTauntGuitar
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsFrontierJustice
+		response EngineerTauntGuitar
+	}
+	rule EngineerTauntFestiveGuitar
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsFestiveFrontierJustice
+		response EngineerTauntGuitar
+	}
+	rule EngineerTauntAustraliumGuitar
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsAustraliumFrontierJustice
+		response EngineerTauntGuitar
+	}
+	rule EngineerTauntPomson
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsPomson
+		response EngineerTauntPrimary
+	}
+	rule EngineerTauntPlayerRescueRanger
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsRescueRanger
+		response EngineerTauntPrimary
+	}
+	rule EngineerTauntLaserPointer
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsLaserPointer
+		response EngineerTauntSecondary
+	}
+	rule EngineerTauntPlayerShortCircuit
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsShortCircuit
+		response EngineerTauntMelee
+	}
+	rule EngineerTauntHandgunScoutSecondary
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsHandgunScoutSecondary
+		response EngineerTauntSecondary
+	}
+	rule EngineerTauntRobotArm
+	{
+		criteria ConceptPlayerTaunt IsEngineer WeaponIsRobotArm
+		response EngineerTauntRobotArm
+	}
+	rule EngineerTauntEurekaEffect
+	{
+		criteria ConceptTauntEurekaTeleport IsEngineer WeaponIsEurekaEffect
+		response EngineerTauntEurekaEffect
+	}
+	rule EngineerTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsEngineer
+		response EngineerTauntLaugh
+	}
+//-----------------------------
+//--MEDIC STUFF--
+//-----------------------------
+	response "MedicTauntLaugh"
+	{
+		scene "scenes/player/Medic/low/taunt_laugh.vcd"
+	}
+	rule MedicTauntHealArrow
+	{
+		criteria ConceptPlayerTaunt IsMedic WeaponIsHealArrow
+		response MedicTauntPrimary	
+	}
+	rule MedicTauntPlayerKritzkriegTF2
+	{
+		criteria ConceptPlayerTaunt IsMedic WeaponIsKritzkriegTF2
+		response MedicTauntKritzkrieg
+	}
+	rule MedicTauntUbersawTF2
+	{
+		criteria ConceptPlayerTaunt IsMedic WeaponIsUbersawTF2
+		response MedicTauntUbersaw
+	}
+	rule MedicTauntFestiveUbersaw
+	{
+		criteria ConceptPlayerTaunt IsMedic WeaponIsFestiveUbersaw
+		response MedicTauntUbersaw
+	}
+	rule MedicTauntBust
+	{
+		criteria ConceptPlayerTaunt IsMedic WeaponIsHippocrates
+		response MedicTauntPrimary
+	}
+	rule MedicTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsMedic
+		response MedicTauntLaugh
+	}
+//-----------------------------
+//--SNIPER STUFF--
+//-----------------------------
+	response "SniperTauntLaugh"
+	{
+		scene "scenes/player/Sniper/low/taunt_laugh.vcd"
+	}
+	rule SniperTauntPlayerBazaarBargain
+	{
+		criteria ConceptPlayerTaunt IsSniper WeaponIsBazaarBargain
+		response SniperTauntPrimary
+	}
+	rule SniperTauntPlayerPrimaryClassic
+	{
+		criteria ConceptPlayerTaunt IsSniper WeaponIsClassicSniperrifle
+		response SniperTauntPrimary
+	}
+	rule SniperTauntPlayerChargedSecondary
+	{
+		criteria ConceptPlayerTaunt IsSniper WeaponIsChargedSMG
+		response SniperTauntSecondary
+	}
+	rule SniperTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsSniper
+		response SniperTauntLaugh
+	}
+//-----------------------------
+//--SPY STUFF--
+//-----------------------------
+	response "SpyTauntLaugh"
+	{
+		scene "scenes/player/Spy/low/taunt_laugh.vcd"
+	}
+	rule SpyTauntLaugh
+	{
+		criteria ConceptTauntLaugh IsSpy
+		response SpyTauntLaugh
+	}
